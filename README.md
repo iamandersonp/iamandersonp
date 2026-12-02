@@ -1,3 +1,3 @@
 # Mis estadisticas
 
-<img src="wakatime/stats.svg?v=20261201" width="400" alt="" />
+<img src="wakatime/stats.svg?v=20261202" width="400" alt="" />
